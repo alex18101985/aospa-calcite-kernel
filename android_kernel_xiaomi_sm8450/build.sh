@@ -8,7 +8,7 @@ KP_ROOT="$(realpath ../..)"
 TC_DIR="$KP_ROOT/prebuilts-master/clang/host/linux-x86/clang-r639965"
 PREBUILTS_DIR="$KP_ROOT/prebuilts/kernel-build-tools/linux-x86"
 BRANCH="calcite"
-KERNEL_NAME="calcite"
+KERNEL_NAME="vertex"
 MODULES_REPO="sm8450-modules"
 DT_REPO="sm8450-devicetrees"
 
